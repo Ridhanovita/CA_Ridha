@@ -1,0 +1,13 @@
+Nama	: Ridha Novita Handayani
+Nim	: 20240140022
+
+1.	Pemrograman Prosedural berbeda dengan Pemrograman berorientasi objek dikarenakan Pemrograman berorientasi objek adalah pemrograman yang sangat berfokus pada objek dan data disusun dengan class, object.
+2.	Encapsulation adalah slah satu cara untuk memberikan batasan akses oleh karena itu mengapa kita memerlukan access modifier seperti private untuk memastikan tidak semua bisa mengaksesnya
+3.	Class merupakan lingkup objek permisalan didunia nyata adalah mata kuliah merupakan class nya dan mahasiswa yang ad/ mendaftar pada matakuliah tersebut adalah objeknya
+4.	Private: hanya dapat diakses oleh class tersebut sendiri, protected: sangat mirip dengan private yang hanya diakses oleh yang sudah ditentukan, public: dapat diakses oleh semua 
+5.	Constructor digunakan untuk insialisasi dari member class tersebut sehingga harus memiliki nama yang sama dengan class dan tidak memiliki value return dieksekusi pertama sesuai dengan pemanggilan classnya
+6.	Function Overloading adalah function  yang dijalankan secra berutuan sedangkan Function Overriding menumpuk atau menghilangkan data lama digantikan data baru saat ditampilkan
+7.	Desctructor adalah fungsi kusus dengan pengunaan ~ saat kita akan menghancurkan objek setelah objek dijalankan, dan kenapa dalam inherintance kita membutuhkan vitrual destructor dikarenkan kita juga perlu untuk menghapus objek tidak hanya pada induk tetapi juga anak sehingga dibutuhkan adanya virtual
+8.	Friend Function adalah fungsi luar yang diberikan izin untuk mengakses protected/private begitu juga dengan Friend Class adalah class yang diberikan akses untuk mengakses member private/protected. Pengunaan friend tidak dalam inherintance, dan dapat melemahkan encapsulation
+9.	Kata kunci This dalam c++ merepresentasikan alamat objek saat ini berguna saat nama parameter sama dengan member
+10.	static pada atribut atau method sebuah class memiliki fungsi untuk agar member variable tersbut dimiliki oleh semua
